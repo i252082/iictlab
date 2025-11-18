@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+</head>
+<body>
+
+    <h1 style="text-align:center;">Student Information Table</h1>
+
+    <table 
+        style="width:80%; margin:auto; border:2px solid ; text-align:center;">
+
+        <tr>
+            <th style="background-color:rgb(249, 3, 3); color:white; padding:10px; font-size:18px; border:1px solid black;">Student ID</th>
+            <th style="background-color:rgb(249, 3, 3); color:white; padding:10px; font-size:18px; border:1px solid black;">Name</th>
+            <th style="background-color:rgb(249, 3, 3); color:white; padding:10px; font-size:18px; border:1px solid black;">Age</th>
+            <th style="background-color:rgb(249, 3, 3); color:white; padding:10px; font-size:18px; border:1px solid black;">Gender</th>
+            <th style="background-color:rgb(249, 3, 3); color:white; padding:10px; font-size:18px; border:1px solid black;">Marks</th>
+            <th style="background-color:rgb(249, 3, 3); color:white; padding:10px; font-size:18px; border:1px solid black;">City</th>
+        </tr>
+
+        <tr>
+            <td style="padding:10px; border:1px solid black;">101</td>
+            <td style="padding:10px; border:1px solid black;">Ali Ahmed</td>
+            <td style="padding:10px; border:1px solid black;">20</td>
+            <td style="padding:10px; border:1px solid black;">Male</td>
+            <td style="padding:10px; border:1px solid black;">450</td>
+            <td style="padding:10px; border:1px solid black;">Islamabad</td>
+        </tr>
+
+        <tr>
+            <td style="padding:10px; border:1px solid black;">102</td>
+            <td style="padding:10px; border:1px solid black;">Sara Khan</td>
+            <td style="padding:10px; border:1px solid black;">19</td>
+            <td style="padding:10px; border:1px solid black;">Female</td>
+            <td style="padding:10px; border:1px solid black;">480</td>
+            <td style="padding:10px; border:1px solid black;">Lahore</td>
+        </tr>
+
+        <tr>
+            <td style="padding:10px; border:1px solid black;">103</td>
+            <td style="padding:10px; border:1px solid black;">Usman Tariq</td>
+            <td style="padding:10px; border:1px solid black;">21</td>
+            <td style="padding:10px; border:1px solid black;">Male</td>
+            <td style="padding:10px; border:1px solid black;">430</td>
+            <td style="padding:10px; border:1px solid black;">Karachi</td>
+        </tr>
+
+        <tr>
+            <td style="padding:10px; border:1px solid black;">104</td>
+            <td style="padding:10px; border:1px solid black;">Ayesha Noor</td>
+            <td style="padding:10px; border:1px solid black;">20</td>
+            <td style="padding:10px; border:1px solid black;">Female</td>
+            <td style="padding:10px; border:1px solid black;">490</td>
+            <td style="padding:10px; border:1px solid black;">Peshawar</td>
+        </tr>
+
+        <tr>
+            <td style="padding:10px; border:1px solid black;">105</td>
+            <td style="padding:10px; border:1px solid black;">Hamza Bilal</td>
+            <td style="padding:10px; border:1px solid black;">22</td>
+            <td style="padding:10px; border:1px solid black;">Male</td>
+            <td style="padding:10px; border:1px solid black;">410</td>
+            <td style="padding:10px; border:1px solid black;">Quetta</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <div style="text-align:center;">
+        <button onclick="showStudentInfo()" style="padding:10px 20px; font-size:16px;">Show Student Info</button>
+        <button onclick="showLabInfo()" style="padding:10px 20px; font-size:16px;">Show Lab Info</button>
+        <button onclick="customAlert()" style="padding:10px 20px; font-size:16px;">Custom Alert</button>
+    </div>
+
+    <script>
+        function showStudentInfo() {
+            console.log("Displaying student information...");
+            window.alert("This webpage displays student records in an HTML table.");
+        }
+
+        function showLabInfo() {
+            console.log("Displaying lab information...");
+            window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+        }
+
+        function customAlert() {
+              console.log("Displaying Custom Alert...");
+            alert("hi! Sami");  // Replace Sami with your name if needed
+        }
+    </script>
+
+</body>
+</html>
